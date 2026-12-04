@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verciano Cleaning LLC | Premium Cleaning in New Hampshire</title>
+<meta name="description" content="Premium residential and commercial cleaning in Nashua, Manchester and across New Hampshire. Free quotes. 603-931-6500.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Canaria";src:url("fonts/Canaria.woff2") format("woff2"),url("fonts/Canaria.otf") format("opentype"),url("fonts/Canaria.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"WesternRisk";src:url("fonts/WesternRisk.woff2") format("woff2"),url("fonts/WesternRisk.otf") format("opentype"),url("fonts/WesternRisk.ttf") format("truetype");font-display:swap}
+:root{--bg:#050b18;--p:#3b82ff;--a:#2ee6c5;--gold:#f5d38a;--txt:#c8d3ea;--glass:rgba(255,255,255,.06);--bd:rgba(255,255,255,.14);
+--display:"Canaria","Cinzel Decorative",Georgia,serif;--script:"WesternRisk","Great Vibes",cursive}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);font-weight:400;color:#fff;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.orb{position:fixed;border-radius:50%;filter:blur(110px);opacity:.38;z-index:-1;animation:float 14s ease-in-out infinite}
+.o1{width:520px;height:520px;background:var(--p);top:-120px;left:-120px}.o2{width:460px;height:460px;background:var(--a);bottom:-140px;right:-120px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(60px,50px) scale(1.12)}}
+.grad{background:linear-gradient(90deg,var(--gold),var(--a),var(--p),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200%}}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1100px,92%);display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 22px;background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--bd);border-radius:60px;z-index:50}
+nav img{height:40px}nav .l{display:flex;gap:26px;align-items:center;font-size:.92rem;font-weight:500}
+.btn{display:inline-block;padding:15px 34px;border-radius:60px;font-weight:700;background:linear-gradient(120deg,var(--p),var(--a));color:#04101f;box-shadow:0 0 35px #2ee6c555;transition:.3s}
+.btn:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 0 55px #2ee6c599}
+.btn.o{background:var(--glass);color:#fff;border:1px solid var(--bd);box-shadow:none;backdrop-filter:blur(10px)}.btn.sm{padding:10px 22px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:140px 6% 90px;position:relative}
+.badge{display:inline-flex;gap:8px;padding:8px 20px;border:1px solid var(--gold);color:var(--gold);border-radius:50px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:28px}
+.hero h1{font-size:clamp(2.6rem,7vw,5.6rem);max-width:950px;margin:auto}
+.script{font-family:var(--script);font-size:clamp(2rem,5vw,3.4rem);color:var(--gold);margin-top:18px}
+.hero p{font-size:1.1rem;max-width:600px;margin:18px auto 40px}
+.cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.stars{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.stars i{position:absolute;width:6px;height:6px;background:#fff;border-radius:50%;box-shadow:0 0 14px 4px #ffffff88;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.1;transform:scale(.5)}50%{opacity:1;transform:scale(1.4)}}
+.marq{overflow:hidden;border-block:1px solid var(--bd);padding:18px 0;background:var(--glass)}
+.marq div{display:flex;gap:60px;width:max-content;animation:mq 28s linear infinite;font-family:var(--display);font-size:1.5rem;color:var(--gold);white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:110px 6%;max-width:1200px;margin:auto}
+.eyebrow{text-align:center;color:var(--gold);font-family:var(--script);font-size:2.3rem}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);text-align:center;margin:4px 0 54px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px}
+.card{background:var(--glass);backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:28px;padding:38px 30px;transition:.4s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--x,50%) var(--y,0),#2ee6c533,transparent 55%);opacity:0;transition:.4s}
+.card:hover{transform:translateY(-10px);border-color:var(--a)}.card:hover::before{opacity:1}
+.ico{font-size:2.4rem;margin-bottom:16px;filter:drop-shadow(0 0 14px #2ee6c5aa)}.card h3{font-size:1.7rem;margin-bottom:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center;background:linear-gradient(135deg,#0d2250,#0a3b4a);border:1px solid var(--bd);border-radius:36px;padding:56px 30px;max-width:1100px;margin:0 auto}
+.stats b{display:block;font-family:var(--display);font-weight:400;font-size:2.6rem;color:var(--gold)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:1px solid var(--bd);background:linear-gradient(160deg,#10285a,#0b4f55);transition:.5s}
+.gal img:hover{transform:scale(1.04) rotate(-1deg);box-shadow:0 0 50px #3b82ff55}
+.ctr{text-align:center;margin-top:34px;color:var(--a);font-weight:600}
+.steps{counter-reset:s}.step{counter-increment:s}.step::after{content:"0" counter(s);position:absolute;right:24px;top:6px;font-family:var(--display);font-size:4.5rem;color:#ffffff10}
+form{max-width:640px;margin:auto;display:grid;gap:14px;background:var(--glass);backdrop-filter:blur(22px);border:1px solid var(--bd);border-radius:36px;padding:44px;box-shadow:0 30px 80px #000a}
+input,select,textarea{width:100%;padding:16px 20px;background:#ffffff0d;border:1px solid var(--bd);border-radius:18px;color:#fff;font:inherit;outline:none;transition:.3s}
+select option{color:#000}input::placeholder,textarea::placeholder{color:#8fa0c2}
+input:focus,select:focus,textarea:focus{border-color:var(--a);box-shadow:0 0 0 4px #2ee6c522}
+form button{border:0;cursor:pointer;font:inherit;font-weight:700;font-size:1.05rem}
+footer{border-top:1px solid var(--bd);text-align:center;padding:60px 6% 110px}footer a{color:var(--a)}footer p{margin:8px 0}
+.bar{position:fixed;bottom:12px;left:12px;right:12px;display:flex;gap:10px;z-index:60}
+.bar a{flex:1;text-align:center;padding:15px;border-radius:50px;font-weight:700;backdrop-filter:blur(16px)}
+.bar .c{background:var(--glass);border:1px solid var(--bd);color:#fff}.bar .q{background:linear-gradient(120deg,var(--p),var(--a));color:#04101f}
+.rv{opacity:0;transform:translateY(40px);transition:1s cubic-bezier(.2,.7,.2,1)}.rv.on{opacity:1;transform:none}
+@media(min-width:800px){.bar{display:none}footer{padding-bottom:60px}}
+@media(max-width:700px){nav .l a:not(.btn){display:none}section{padding:80px 6%}form{padding:28px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div class="orb o1"></div><div class="orb o2"></div>
+<nav><img src="logo.png" alt="Verciano Cleaning LLC"><div class="l"><a href="#services">Services</a><a href="#work">Work</a><a href="#quote">Quote</a><a class="btn sm" href="tel:+16039316500">603-931-6500</a></div></nav>
+<header class="hero"><div class="stars" id="stars"></div><div>
+<span class="badge">&#10022; Premium Cleaning &middot; New Hampshire</span>
+<h1>Where every surface <span class="grad">shines</span></h1>
+<div class="script">Elegance in every detail</div>
+<p>Luxury-level residential and commercial cleaning, delivered with care.</p>
+<div class="cta"><a class="btn" href="#quote">Get a Free Quote</a><a class="btn o" href="tel:+16039316500">Call 603-931-6500</a></div></div></header>
+<div class="marq"><div id="mq"></div></div>
+<section id="services"><p class="eyebrow">What we do</p><h2>Crafted <span class="grad">Services</span></h2>
+<div class="grid">
+<div class="card rv"><div class="ico">&#127969;</div><h3>Residential</h3><p>Weekly, bi-weekly, monthly or one-time cleans for homes that feel brand new.</p></div>
+<div class="card rv"><div class="ico">&#127970;</div><h3>Commercial</h3><p>Offices and storefronts presented at their absolute best.</p></div>
+<div class="card rv"><div class="ico">&#128142;</div><h3>Deep Clean</h3><p>Hard-to-reach corners, kitchens and baths, restored to sparkle.</p></div>
+<div class="card rv"><div class="ico">&#129695;</div><h3>Windows &amp; Floors</h3><p>Streak-free glass and gleaming floors, inside and out.</p></div></div></section>
+<section><p class="eyebrow">How it works</p><h2>Effortless in <span class="grad">Three Steps</span></h2>
+<div class="grid steps">
+<div class="card step rv"><h3>Request</h3><p>Send the form or call. Free, no-pressure quote.</p></div>
+<div class="card step rv"><h3>Schedule</h3><p>Pick a time that fits your life.</p></div>
+<div class="card step rv"><h3>Sparkle</h3><p>Walk into a spotless, welcoming space.</p></div></div></section>
+<div class="stats rv"><div><b>Free</b>Quotes</div><div><b>2</b>Homes &amp; Businesses</div><div><b>NH</b>Locally Owned</div><div><b>100%</b>Detail Focused</div></div>
+<section id="work"><p class="eyebrow">Portfolio</p><h2>See the <span class="grad">Difference</span></h2>
+<div class="gal"><img class="rv" src="photo1.jpg" alt="Spotless kitchen"><img class="rv" src="photo2.jpg" alt="Clean bathroom"><img class="rv" src="photo3.jpg" alt="Fresh living room"></div>
+<p class="ctr"><a href="https://www.instagram.com/vercianocleanings/">More on Instagram @vercianocleanings &rarr;</a></p></section>
+<section id="quote"><p class="eyebrow">Let's talk</p><h2>Request Your <span class="grad">Free Quote</span></h2>
+<form class="rv" action="https://formsubmit.co/vercianocleaning@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New quote request - Verciano Cleaning"><input type="hidden" name="_captcha" value="false">
+<input name="name" placeholder="Your name" required><input name="phone" type="tel" placeholder="Phone" required>
+<input name="email" type="email" placeholder="Email (optional)">
+<select name="service"><option>Residential Cleaning</option><option>Commercial Cleaning</option><option>Deep Clean</option><option>Window Cleaning</option><option>Floor Cleaning</option></select>
+<input name="city" placeholder="City / Town"><textarea name="details" rows="4" placeholder="Tell us about your space"></textarea>
+<input type="text" name="_honey" style="display:none"><button class="btn" type="submit">Send My Request</button></form></section>
+<footer><img src="logo.png" alt="" style="height:54px;margin-bottom:10px"><p><strong style="color:#fff">Verciano Cleaning LLC</strong></p><p>Serving Nashua, Manchester &amp; New Hampshire</p>
+<p><a href="tel:+16039316500">603-931-6500</a> &middot; <a href="mailto:vercianocleaning@gmail.com">Email</a> &middot; <a href="https://www.instagram.com/vercianocleanings/">Instagram</a> &middot; <a href="https://www.facebook.com/p/Verciano-Cleaning-61576124764199/">Facebook</a></p><p>&copy; 2026 Verciano Cleaning LLC</p></footer>
+<div class="bar"><a class="c" href="tel:+16039316500">Call</a><a class="q" href="#quote">Free Quote</a></div>
+<script>
+const st=document.getElementById('stars');for(let i=0;i<28;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';st.appendChild(s)}
+const w=['Residential','Commercial','Deep Cleaning','Windows','Floors','Free Quotes','Nashua','Manchester','New Hampshire'];
+document.getElementById('mq').innerHTML=(w.map(x=>'<span>&#10022; '+x+'</span>').join('')).repeat(2);
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('on')}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*.08+'s';io.observe(el)});
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
+</script></body></html>
